@@ -1,0 +1,24 @@
+tensorflow==2.11.1
+keras==2.11.0
+numpy==1.21.1
+scikit-learn==0.23.2
+opencv-python
+scikit-image
+torch==2.0.1
+torchvision==0.15.2
+flask==2.3.2
+werkzeug==2.3.7
+pandas
+textblob
+nltk
+pyttsx3
+pymysql==1.1.0
+mysqlclient==2.2.4
+django==3.1.7
+How to install using this file
+
+In terminal run:
+
+pip install -r requirements.txt
+
+This will install all required libraries automatically.
